@@ -4,6 +4,8 @@ from pathlib import Path
 from app.extraction.pipeline import DocumentProcessingPipeline
 
 
+import utils.transport
+import utils.session
 def main() -> None:
     if len(sys.argv) != 2:
         print(
